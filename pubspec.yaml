@@ -1,0 +1,51 @@
+name: academy_fixed
+description: A Flutter application for Ali Academy
+
+# Prevents accidental publishing to pub.dev
+publish_to: 'none'
+
+version: 1.0.0+2
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Standard Flutter packages
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+
+  # State Management
+  provider: ^6.1.1
+
+  # Firebase dependencies - Updated to latest stable versions
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Using the latest stable version of linting
+  flutter_lints: ^6.0.0
+  # ADD THIS LINE for launcher icons
+  flutter_launcher_icons: ^0.14.4
+
+# The Flutter section configures assets, fonts, etc.
+flutter:
+  uses-material-design: true
+
+  # Asset Configuration
+  assets:
+    - assets/images/logo.png  # ADD YOUR LOGO PATH HERE
+
+# ADD THIS ENTIRE SECTION for icon configuration
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"  # This must match your actual file path
+  # Optional Android adaptive icon settings
+  # adaptive_icon_background: "#FFFFFF"  # White background
+  # adaptive_icon_foreground: "assets/images/logo.jpg"

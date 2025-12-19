@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "272340822118",
+    "project_id": "ali-academy-59e1a",
+    "storage_bucket": "ali-academy-59e1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272340822118:android:943b8d534d05bd512725a7",
+        "android_client_info": {
+          "package_name": "com.aliacademy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmjDfym04LZ_HGnvghtv_SkAfnnLOKDws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272340822118:android:bf3e8714ff2d45902725a7",
+        "android_client_info": {
+          "package_name": "com.example.academy_fixed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmjDfym04LZ_HGnvghtv_SkAfnnLOKDws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
